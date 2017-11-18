@@ -1,5 +1,6 @@
 ### Biblioteka do komunikacji z bazą
 * https://github.com/Readify/Neo4jClient/wiki
+* https://thenewstack.io/graph-database-neo4j-net-client/
 
 ### reprezentacja wezła w .net
 * https://msdn.microsoft.com/en-us/library/ms379572(v=vs.80).aspx
