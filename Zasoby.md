@@ -7,3 +7,6 @@
 ### reprezentacja grafu w .net
 * https://msdn.microsoft.com/en-us/library/ms379574(v=vs.80).aspx
 * http://www.vcskicks.com/representing-graphs.php
+
+### .net Identity provider
+*https://github.com/DotNet4Neo4j/Neo4j.AspNet.Identity
