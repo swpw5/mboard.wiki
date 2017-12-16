@@ -1,0 +1,1 @@
+[Wzór](https://1drv.ms/w/s!AkwSGXW8IDNNxl5cWHrAygvtJAC5)
