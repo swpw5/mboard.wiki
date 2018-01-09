@@ -10,3 +10,7 @@
 
 ### .net Identity provider
 *https://github.com/DotNet4Neo4j/Neo4j.AspNet.Identity
+
+### biblioteki do sciagniecia ###
+
+https://www.nwoods.com/products/downloads.html
